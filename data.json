@@ -1,0 +1,13 @@
+{
+    "income": [
+        {
+            "amount": 30000.0,
+            "category": "30000"
+        },
+        {
+            "amount": 30000.0,
+            "category": "30000"
+        }
+    ],
+    "expenses": []
+}
